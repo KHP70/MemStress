@@ -4,8 +4,6 @@ A modern native Windows GUI app (Rust + egui/eframe) that stress tests your
 free RAM. Each worker thread allocates memory, continuously writes and
 verifies data patterns, and reports throughput and bit errors.
 
-![layout](docs/layout.png)
-
 ## Features
 
 - **Multi-threaded**: 1–32 worker threads for parallel memory pressure
